@@ -5,7 +5,7 @@ node_modules/
 # Production builds
 /product-ui/build
 /product-ui/dist
-/product-api/dist
+
 
 # Environment variables
 .env
